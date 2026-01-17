@@ -1,0 +1,1 @@
+# earhquake_1stproject
